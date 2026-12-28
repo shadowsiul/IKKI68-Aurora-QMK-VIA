@@ -15,7 +15,7 @@ This firmware is only for the board with USB ID `706B:0011`, an ATmega32U4 and t
 
 ## Download
 
-Get `wuque_ikki68_aurora_via.hex` from the [latest release](https://github.com/shadowsiul/IKKI68-Aurora-QMK-VIA/releases/latest). GitHub Actions rebuilds it from the latest QMK `master` on every push. It has not been tested on hardware yet.
+Get `wuque_ikki68_aurora_via.hex` from the [latest release](https://github.com/shadowsiul/IKKI68-Aurora-QMK-VIA/releases/latest). GitHub Actions rebuilds it from the latest QMK `master` on every push. Flashed on a real IKKI68 Aurora on 2026-12-28 and working in basic use.
 
 ## Flash
 
