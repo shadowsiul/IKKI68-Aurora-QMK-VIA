@@ -10,19 +10,18 @@ This firmware is only for the board with USB ID `706B:0011`, an ATmega32U4 and t
 
 | Path | What it is |
 |---|---|
-| `firmware/ikki68_aurora_via_prebuilt.hex` | Prebuilt firmware |
 | `via/ikki68_aurora.json` | VIA definition, in case VIA doesn't detect the board |
 | `keyboards/wuque/ikki68_aurora/keymaps/via/` | Keymap source |
 
-The prebuilt firmware was compiled from [qmk_firmware `6edd617`](https://github.com/qmk/qmk_firmware/commit/6edd6171afbf32db7149817868f47aadf6259ebe) (2026-12-25) with avr-gcc 7.3.0. It has not been tested on hardware yet.
+## Download
 
-SHA-256: `f052a4fb1e58cd6ece146412e36e412216670bd64a44b00bd447ba0799da402f`
+Get `wuque_ikki68_aurora_via.hex` from the [latest release](https://github.com/shadowsiul/IKKI68-Aurora-QMK-VIA/releases/latest). GitHub Actions rebuilds it from the latest QMK `master` on every push. It has not been tested on hardware yet.
 
 ## Flash
 
 Flashing replaces the current firmware, and holding Esc erases saved settings, so note any custom keymap or macros first.
 
-1. Open the `.hex` in [QMK Toolkit](https://github.com/qmk/qmk_toolkit/releases) and set the MCU to `ATmega32U4`.
+1. Open the downloaded `.hex` in [QMK Toolkit](https://github.com/qmk/qmk_toolkit/releases) and set the MCU to `ATmega32U4`.
 2. Unplug the keyboard, then hold Esc while plugging it back in.
 3. When an Atmel DFU device appears, click **Flash**.
 
@@ -48,8 +47,6 @@ With QMK set up, run this from the repo folder:
 qmk config user.overlay_dir="$(realpath .)"
 qmk compile -kb wuque/ikki68_aurora -km via
 ```
-
-GitHub Actions also builds on every push, using the latest QMK `master`, and posts the result under Releases as `wuque_ikki68_aurora_via.hex`. The prebuilt copy above is attached there too.
 
 ## Credits and license
 
